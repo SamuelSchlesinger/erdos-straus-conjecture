@@ -1,5 +1,4 @@
 import ErdosStraus.Defs
-import Mathlib
 
 namespace ErdosStraus
 

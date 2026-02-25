@@ -20,7 +20,7 @@ In Lean we work with the equivalent Diophantine equation over naturals:
 | `ErdosStraus.Defs` | Core definitions: `IsDecomposition`, `HasDecomposition` | 0 |
 | `ErdosStraus.Basic` | Explicit decompositions for `n = 2, 3, 4, 5` | 0 |
 | `ErdosStraus.SmallCases` | Finite-range theorem for `2 <= n <= 5` | 0 |
-| `ErdosStraus.Conjecture` | Main open conjecture and prime-case variant | 2 |
+| `ErdosStraus.Conjecture` | Main open conjecture and prime-case variant | 1 |
 
 ## Building
 

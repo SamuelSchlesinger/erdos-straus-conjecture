@@ -1,5 +1,5 @@
 import ErdosStraus.Defs
-import Mathlib.Data.Nat.Prime.Defs
+import Mathlib.Data.Nat.Prime.Basic
 
 namespace ErdosStraus
 
@@ -11,6 +11,6 @@ theorem erdos_straus_conjecture : ∀ n : Nat, 2 ≤ n → HasDecomposition n :=
 /-- Open prime case: every prime has a decomposition. -/
 theorem erdos_straus_prime_case : ∀ p : Nat, Nat.Prime p → HasDecomposition p := by
   intro p hp
-  sorry
+  exact erdos_straus_conjecture p hp.two_le
 
 end ErdosStraus

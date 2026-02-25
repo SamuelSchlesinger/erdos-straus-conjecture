@@ -1,5 +1,5 @@
 import ErdosStraus.Basic
-import Mathlib
+import Mathlib.Tactic.IntervalCases
 
 namespace ErdosStraus
 
